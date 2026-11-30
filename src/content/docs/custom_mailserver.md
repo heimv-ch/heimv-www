@@ -1,13 +1,14 @@
 ---
+
 layout: ../../layouts/Article.astro
 title: E-Mail Versand mit eigener Domain
 lead: Automatische E-Mails aus HeimV über eigenen Mailserver verschicken
 featured: true
 ---
 
-Standardmässig werden die E-Mails aus HeimV über die allgemeine Adresse «no-reply@heimv.ch» versendet. Wenn Mieter jedoch eine Antwort an diese Adresse schicken, **landet sie nicht automatisch im eigenen Posteingang**. Es kann eine Weiterleitung beantragt werden, dafüf wird dann aber eine eigener E-Mail Account «organisation@app.heimv.ch». 
+Standardmässig werden die E-Mails aus HeimV über die allgemeine Adresse «no-reply@heimv.ch» versendet. Wenn Mieter jedoch eine Antwort an diese Adresse schicken, **landet sie nicht automatisch im eigenen Posteingang**. Es kann eine Weiterleitung beantragt werden, dafüf wird dann aber eine eigener E-Mail Account «organisation@app.heimv.ch».
 
-Es kann auch ein eigener Mailserver über `SMTP` angebunden werden. 
+Es kann auch ein eigener Mailserver über `SMTP` angebunden werden.
 
 ## Hostpoint, Cyon, GMX & Co.
 
@@ -29,7 +30,6 @@ Gmail und Google Workspaces unterstützt nur noch das Login-Verfahren `XOAUTH2`,
 - Klicke auf «Aktivieren»
   ![](/docs/custom_mailserver/enable-gmail-api.png)
 
-
 #### 3. OAuth consent screen einrichten
 
 - Gehe zu: **APIs & Dienste > OAuth-Zustimmungsbildschirm**
@@ -38,17 +38,16 @@ Gmail und Google Workspaces unterstützt nur noch das Login-Verfahren `XOAUTH2`,
   - App-Name: **HeimV**
   - Support-E-Mail: **info@heimv.ch**
   - Entwickler-E-Mail: **info@heimv.ch**
-  ![](/docs/custom_mailserver/gmail-oauth-consent-1.png)
+    ![](/docs/custom_mailserver/gmail-oauth-consent-1.png)
 
 - Typ: **Intern**
   ![](/docs/custom_mailserver/gmail-oauth-consent-2.png)
 
 - Scopes hinzufügen:
   ![](/docs/custom_mailserver/gmail-oauth-add-scope-1.png)
-
   - `https://mail.google.com/`
-  ![](/docs/custom_mailserver/gmail-oauth-add-scope-2.png)
-  
+    ![](/docs/custom_mailserver/gmail-oauth-add-scope-2.png)
+
 - Speichern und weiter
 
 #### 4. OAuth 2.0-Client-ID erstellen
@@ -60,7 +59,7 @@ Gmail und Google Workspaces unterstützt nur noch das Login-Verfahren `XOAUTH2`,
 - Name: **HeimV**
 - Autorisierte Weiterleitungs-URI hinzufügen:
   - `https://google.github.io/gmail-oauth2-tools/html/oauth2.dance.html`
-- Erstellen 
+- Erstellen
 - Client-ID und Client-Secret notieren und an Filou schicken
 
 #### 5. OAuth Token & Refresh-Token generieren
@@ -68,6 +67,7 @@ Gmail und Google Workspaces unterstützt nur noch das Login-Verfahren `XOAUTH2`,
 Mit der [Dokumentation von Google](https://github.com/google/gmail-oauth2-tools/wiki/OAuth2DotPyRunThrough) können dann die Access- und Refresh-Tokens generiert werden. Filou macht das gerne für euch.
 
 - Token generieren:
+
   ```sh
   $ python oauth2.py --generate_oauth2_token --client_id=<CLIENT_ID> --client_secret=<CLIENT_SECRET>
   ```

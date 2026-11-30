@@ -1,11 +1,12 @@
 ---
+
 layout: ../layouts/MainMarkdown.astro
 title: Versionsübersicht
 ---
 
 ## Version 25.12
 
-*23.12.2025* 🎄
+_23.12.2025_ 🎄
 
 - Feature: Neue Zusätzliche Angabe für Länderauswahl hinzugefügt
 - Feature: Bedingung für erforderliche Zusätzliche Angaben hinzugefügt
@@ -18,21 +19,21 @@ title: Versionsübersicht
 
 ## Version 25.11
 
-*11.11.2025* 
+_11.11.2025_
 
 - Feature: Strukturierte Adresse für QR-Rechnungen verwenden
 - Fix: Auswahl nicht versendeter Rechnungen in Zahlungen erlauben
 
 ## Version 25.10
 
-*16.10.2025* 
+_16.10.2025_
 
 - Feature: Versendete aber nicht zugestellte Benachrichtigungen erneut versuchen
 - Fix: Verarbeitung von Buchungssätzen gefixt
 
 ## Version 25.9
 
-*18.09.2025*
+_18.09.2025_
 
 - Feature: Rechnungen und Rechnungspositionen mit neuem UI
 - Feature: Neue Belegungsart «intern reseviert», der für Reservationsanfragen gesperrt ist
@@ -41,28 +42,24 @@ title: Versionsübersicht
 
 ## Version 25.7
 
-*28.07.2025*
-
+_28.07.2025_
 
 - Feature: Noch nicht versendete Offerten werden neu mit dem Vertrag mitgeschickt
 - Bugfix: Längere Adressen in Rechnungen und Verträgen werden besser dargestellt
-- Bugfix: Doppelte Referenznummern bei Buchungen sind neu nicht mehr möglich. 
-- Bugfix: Abgeschlossene Buchungen werden auch wieder im Belegungskalender angezeigt 
+- Bugfix: Doppelte Referenznummern bei Buchungen sind neu nicht mehr möglich.
+- Bugfix: Abgeschlossene Buchungen werden auch wieder im Belegungskalender angezeigt
 - Bugfix: Auszüge verwenden nun das Ende des ausgewählten Tages statt den Anfang
-- Bugfix: Terminkonflikte werden strenger überprüft. Verwaltungen können neu keine Buchung mit Terminkonflikten mehr erstellen, ohne dass der Haken «Terminkonflikte ignorieren» gesetzt ist. 
-
+- Bugfix: Terminkonflikte werden strenger überprüft. Verwaltungen können neu keine Buchung mit Terminkonflikten mehr erstellen, ohne dass der Haken «Terminkonflikte ignorieren» gesetzt ist.
 
 ## Version 25.6
 
-*02.06.2025*
+_02.06.2025_
 
 - Fix: Keine Fristen mehr für überfällige Anfragen erforderlich (manuell)
 - Feature: Auswahl von Zeiten für Buchungen, die ausgewählt werden können
 - Feature: Neues UI für Bedingungen eingeführt
 
-
 ## Versionen 2024
-
 
 <!-- - Feature: Customize nickname field per organisation
 - Feature: Introduce BookingValidations to conditionally validate bookings
@@ -132,7 +129,6 @@ Bei allen Tarifen gibt es die Möglichkeit mehrere Minima einzustellen:
 
 Es wird immer der grösste daraus resultierende Betrag angewendet. Zusätzlich gibt es auch einen neuen Tariftyp **Tarifgruppe Minimum**, bei dem das jeweilige Minimum auf die gesamte Tarifgruppe angewendet, zu welchem dieser Tarif gehört. In der Rechnung wird dann die Differenz zum Minimum ausgewiesen.
 
-
 #### Kalender auf der eigenen Webseite einbinden
 
 Es können CORS-Origins pro Organisation festgelegt werden, sodass diese dann auf die API von HeimV zugreifen und öffentliche Daten wie den Belegungsplan abrufen und anzeigen können.
@@ -146,10 +142,9 @@ Neben dem Standard ICAL-Feed können Verwalter auch einen «privaten ICAL Feed»
 - Erweiterte Informationen zur Buchung wie Kategorie, Zweck und Bemerkungen
 - Zuegewiesene Funktionäre
 
-
 #### Verbesserte E-Mail-Vorlagen
 
-E-Mail-Vorlagen können wie Text-Vorlagen angepasst werden. Zusätzlich bieten sie die Möglichkeit, hochgeladene Dokumente bedingt anzuhängen, wenn das E-Mail verschickt wird. Es ist möglich, E-Mails vor dem Versand in den «Postausgang» zu legen, damit es noch durch die Verwaltung geprüft und angepasst werden kann. Ebenfalls ist es möglich, optionale E-Mails ganz auszuschalten, wenn die E-Mail-Vorlage als _nicht aktiv_ markiert wird. 
+E-Mail-Vorlagen können wie Text-Vorlagen angepasst werden. Zusätzlich bieten sie die Möglichkeit, hochgeladene Dokumente bedingt anzuhängen, wenn das E-Mail verschickt wird. Es ist möglich, E-Mails vor dem Versand in den «Postausgang» zu legen, damit es noch durch die Verwaltung geprüft und angepasst werden kann. Ebenfalls ist es möglich, optionale E-Mails ganz auszuschalten, wenn die E-Mail-Vorlage als _nicht aktiv_ markiert wird.
 
 #### Sprachen pro Organisation festlegen
 

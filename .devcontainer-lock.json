@@ -1,0 +1,9 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-extra/features/typst:1": {
+      "version": "1.0.7",
+      "resolved": "ghcr.io/devcontainers-extra/features/typst@sha256:76fdde54db77082ade691d3d6ecc431a1ede5622721da8a06b09d4279610d4b5",
+      "integrity": "sha256:76fdde54db77082ade691d3d6ecc431a1ede5622721da8a06b09d4279610d4b5"
+    }
+  }
+}

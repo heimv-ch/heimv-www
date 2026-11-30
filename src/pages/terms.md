@@ -1,15 +1,16 @@
 ---
+
 layout: ../layouts/MainDocument.astro
 title: AGB
 ---
 
 # AGB
 
-*Stand: 25.08.2023*
+_Stand: 25.08.2023_
 
-*HeimV soll die Verwaltung von Pfadiheimen und Gruppenunterkünften
+_HeimV soll die Verwaltung von Pfadiheimen und Gruppenunterkünften
 einfacher machen. Dafür suchen wir eine Beziehung zu unseren Kunden, die
-aufrecht, fair und dem guten Zweck gewidmet ist.*
+aufrecht, fair und dem guten Zweck gewidmet ist._
 
 ## Geltungsbereich
 
@@ -21,9 +22,9 @@ Heimverwaltungssoftware (nachfolgend «HeimV» genannt).
 
 HeimV wird betrieben von:
 
-*HeimV Software, Inhaber Diego Steiner*\
-*Buchhaldenstr. 7*\
-*8610 Uster*
+_HeimV Software, Inhaber Diego Steiner_\
+_Buchhaldenstr. 7_\
+_8610 Uster_
 
 - Mit dem Kunden abgeschlossene Einzelvereinbarungen gehen den
   vorliegenden AGB vor.
@@ -156,5 +157,3 @@ HeimV wird betrieben von:
   Bestimmung und dem Willen der Parteien zum Zeitpunkt des
   Vertragsabschlusses weitestgehend Rechnung trägt. Gleiches gilt für
   eventuelle Lücken in diesen AGB.
-
-

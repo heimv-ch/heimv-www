@@ -1,4 +1,5 @@
 ---
+
 title: Einstellungen der Organisation
 featured: false
 ---
@@ -21,7 +22,7 @@ Hauptsprache der Organisation. Wird als Standard verwendet, wenn der Mieter kein
 
 #### Sprachen
 
-Verfügbare Sprachen, aus denen der Mieter auswählen kann. 
+Verfügbare Sprachen, aus denen der Mieter auswählen kann.
 
 > Die Sprachen sollten erst aktiviert werden, wenn alle Textvorlagen in der enstprechenden Sprache erfasst wurden.
 
@@ -39,21 +40,21 @@ Haupt E-Mail Adresse der Organisation. Wird als Standard für Benachrichtigungen
 
 #### BCC
 
-*optional*
+_optional_
 
-Adresse, an welche jeweils eine Kopie jeder Benachrichtigung geschickt werden soll. Insbesondere hilfreich um den gesamten Mailverkehr nachvollziehen zu können. 
+Adresse, an welche jeweils eine Kopie jeder Benachrichtigung geschickt werden soll. Insbesondere hilfreich um den gesamten Mailverkehr nachvollziehen zu können.
 
 ### Verträge
 
 #### Adresse der Vertretung für Verträge
 
-*optional*
+_optional_
 
 Wird nur auf Verträgen anstatt der Anschrift der Organisation abgedruckt.
 
 #### Vertragsunterschrift Ort
 
-*optional*
+_optional_
 
 Ort der unterhalb der Unterschrift des Vermieters im Vertrag abgedruckt wird.
 
@@ -65,7 +66,7 @@ Bild der Unterschrift des Vermieters im Vertrag abgedruckt wird.
 
 #### Vertrag «per Klick» durch Mieter unterschreiben
 
-*optional*
+_optional_
 
 Erlaubt es den Mietern, den unterschriebenen Vertrag direkt über HeimV wieder hochzuladen. Der unterschriebene Vertrag muss allerdings zwingend durch die Verwaltung nochmals geprüft werden.
 
@@ -73,7 +74,7 @@ Erlaubt es den Mietern, den unterschriebenen Vertrag direkt über HeimV wieder h
 
 #### Standardzahlungsteil
 
-Legt fest, welcher Zahlungsteil standardmässig bei Rechnungen ausgewählt wird. 
+Legt fest, welcher Zahlungsteil standardmässig bei Rechnungen ausgewählt wird.
 
 #### IBAN
 
@@ -81,7 +82,7 @@ IBAN der Organisation, die auf die QR-Rechnung aufgedruckt wird.
 
 #### Referenznummer Präfix
 
-*optional*
+_optional_
 
 Die Referenznummer für QR-Rechnungen wird von HeimV selbst erstellt. Mit dem Präfix kann festgelegt werden, mit welcher Nummer die Referenznummer beginnen soll.
 
@@ -97,7 +98,7 @@ Legt fest, ob das Geburtsdatum des Mieters zwingend angegeben werden muss.
 
 #### Bezeichnung des Übernamens
 
-*optional*
+_optional_
 
 Legt fest, wie das Feld «Übername» dargestellt werden soll, z.B. «Pfadiname».
 
@@ -121,7 +122,7 @@ Legt die Standardzeit für den Beginn der Belegung im Anfrageformular fest. Die 
 
 #### Standardzeit für das Ende der Belegung
 
-Legt die  Standardzeit für das Ende der Belegung im Anfrageformular fest. Die Zeit kann durch den Mieter geändert werden.
+Legt die Standardzeit für das Ende der Belegung im Anfrageformular fest. Die Zeit kann durch den Mieter geändert werden.
 
 #### Beginn der Belegung auswählbare Zeiten
 
@@ -133,7 +134,7 @@ Legt fest, welche Zeiten der Mieter für das Ende der Belegung auswählen kann. 
 
 #### Frist für Kurzfristige Reservationsanfragen
 
-Legt fest, welche Belegungen als kurzfristig gelten. 
+Legt fest, welche Belegungen als kurzfristig gelten.
 
 #### Reservationsfenster
 
@@ -149,13 +150,13 @@ Format: [ISO 8601 Zeitspannen](https://de.wikipedia.org/wiki/ISO_8601#Zeitspanne
 
 ### Fristeinstellungen
 
-Die Fristen sind im Format [ISO 8601 Zeitspannen](https://de.wikipedia.org/wiki/ISO_8601#Zeitspannen) anzugeben. 
+Die Fristen sind im Format [ISO 8601 Zeitspannen](https://de.wikipedia.org/wiki/ISO_8601#Zeitspannen) anzugeben.
 
 Beispiele:
 
 - `P2Y`: 2 Jahre
 - `P1Y6M`: 1 Jahr und 6 Monate
-- `P14D`: 14 Tage 
+- `P14D`: 14 Tage
 - `PT12H30M`: 12 Stunden und 30 Minuten
 - `P3Y6M4DT12H30M17S`: 3 Jahre, 6 Monate, 4 Tage, 12 Stunden, 30 Minuten und 17 Sekunden
 
@@ -167,13 +168,13 @@ Gibt die Frist an, innert welcher der Mieter seine E-Mail Adresse bestätigen mu
 
 #### Frist für provisorische Reservationsanfragen
 
-Gibt die Frist an, innert welcher der Mieter seine provisorische Anfrage definitiv stellen oder zurückziehen muss. 
+Gibt die Frist an, innert welcher der Mieter seine provisorische Anfrage definitiv stellen oder zurückziehen muss.
 
 Sollte der Mieter nicht innerhalb der Frist reagieren, wird die Anfrage «überfällig» und verfällt noch nicht direkt.
 
 #### Frist für fehlende Mieterangaben
 
-Gibt die Frist an, innert welcher der Mieter seine Angaben vervollständigen muss, wenn die Anfrage über einen Vermittler hereingekommen ist. 
+Gibt die Frist an, innert welcher der Mieter seine Angaben vervollständigen muss, wenn die Anfrage über einen Vermittler hereingekommen ist.
 
 Sollte der Mieter nicht innerhalb der Frist reagieren, wird die Anfrage «überfällig» und verfällt noch nicht direkt.
 
@@ -185,7 +186,7 @@ Kann leer gelassen werden, damit die Anfrage gar nie verfällt.
 
 #### Frist für Vertragseingänge
 
-Gibt die Frist an, innert welcher der Mieter den unterschriebenen Vertrag zurückschicken muss. 
+Gibt die Frist an, innert welcher der Mieter den unterschriebenen Vertrag zurückschicken muss.
 
 Sollte der Mieter nicht innerhalb der Frist reagieren, wird die Buchung «überfällig».
 
@@ -195,11 +196,11 @@ Gibt an, um wie viel Zeit der Mieter gewisse Fristen verlängern kann.
 
 #### Standardmässige Zahlungsfrist (Akontorechnung)
 
-Gibt die Frist an, innert welcher der Mieter den Akonto begleichen muss. 
+Gibt die Frist an, innert welcher der Mieter den Akonto begleichen muss.
 
 #### Standardmässige Zahlungsfrist
 
-Gibt die Frist an, innert welcher der Mieter die Rechnungen begleichen muss. 
+Gibt die Frist an, innert welcher der Mieter die Rechnungen begleichen muss.
 
 #### Frist für Zahlung überfällig
 

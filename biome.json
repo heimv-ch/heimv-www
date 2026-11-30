@@ -1,7 +1,7 @@
 {
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!**/.pnpm-store", "!**/dist", "!**/.astro", "!**/src/env.d.ts"]
+    "includes": ["**", "!**/.pnpm-store", "!**/dist", "!**/.astro", "!**/*.svg", "!**/src/env.d.ts"]
   },
   "formatter": {
     "enabled": true,

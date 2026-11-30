@@ -1,15 +1,16 @@
 ---
+
 title: Tarife und Verbrauch
 lead: Preisstuktur flexibel abbilden und abrechnen
 featured: true
 ---
 
-Die Preisstruktur wird in HeimV über die **Tarife** abgebildet. Die Struktur muss *flach* erfasst werden, also so, dass jeder Tarif genau einen Preis abbildet.  
+Die Preisstruktur wird in HeimV über die **Tarife** abgebildet. Die Struktur muss _flach_ erfasst werden, also so, dass jeder Tarif genau einen Preis abbildet.
 
-Beispiel: *Übernachtung: 15.– pro Person und Nacht, Pfadis 10% Rabatt* wird als 2 einzelne Tarife erfasst:
+Beispiel: _Übernachtung: 15.– pro Person und Nacht, Pfadis 10% Rabatt_ wird als 2 einzelne Tarife erfasst:
 
-1. *Übernachtung: 15.-*
-2. *Übernachtung Pfadi: 13.50*
+1. _Übernachtung: 15.-_
+2. _Übernachtung Pfadi: 13.50_
 
 Der passende Tarif kann dann pro Buchung mit [Bedingungen](./booking_conditions.md) automatisch ausgewählt werden.
 
@@ -27,14 +28,13 @@ Anwendungszwecke:
 
 ### Verbrauch
 
-Mit dem Tariftyp «Verbrauch» kann ein Verbrauch pro Einheit erfasst werden. 
+Mit dem Tariftyp «Verbrauch» kann ein Verbrauch pro Einheit erfasst werden.
 
 Anwendungszwecke:
 
 - Tagespauschale für Feste
 - Brennholz pro Harass
 - Fixleintücher pro Stück
-
 
 ### nach Zählerstand
 

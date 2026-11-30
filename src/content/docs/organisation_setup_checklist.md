@@ -1,4 +1,5 @@
 ---
+
 title: Einrichtungscheckliste
 lead: Damit nach der Einrichtung nichts vergessen geht
 ---

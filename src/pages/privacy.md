@@ -1,22 +1,23 @@
 ---
+
 layout: ../layouts/MainDocument.astro
 title: Datenschutzerklärung
 ---
 
 # Datenschutz&shy;erklärung
 
-*Stand: 02.09.2023*
+_Stand: 02.09.2023_
 
-«HeimV» ist eine Buchungsplattform für Pfadiheime und Gruppenhäuser.  Dabei agiert HeimV nicht als Vermieterin, sondern stellt nur ein Tool zur Verwaltung von Buchungen und Buchungsanfragen für die Organisation, die ein Heim betreibt, zur Verfügung. HeimV finanziert sich über die Beiträge der vermietenden Organisation und **niemals** über den Verkauf von Daten.
+«HeimV» ist eine Buchungsplattform für Pfadiheime und Gruppenhäuser. Dabei agiert HeimV nicht als Vermieterin, sondern stellt nur ein Tool zur Verwaltung von Buchungen und Buchungsanfragen für die Organisation, die ein Heim betreibt, zur Verfügung. HeimV finanziert sich über die Beiträge der vermietenden Organisation und **niemals** über den Verkauf von Daten.
 
 ## Kontaktadressen
 
 Datenschutzbeauftragter und verantwortlich für die Bearbeitung von Personendaten:
 
-*Diego Steiner*\
-*Buchhaldenstr. 7*\
-*8610 Uster*\
-*[privacy@heimv.ch](mailto:privacy@heimv.ch)*
+_Diego Steiner_\
+_Buchhaldenstr. 7_\
+_8610 Uster_\
+_[privacy@heimv.ch](mailto:privacy@heimv.ch)_
 
 ## Datenerhebung und Verwendungszweck
 
@@ -96,4 +97,3 @@ Sie können jederzeit eine unentgeltliche Auskunft über die bei uns zu ihrer Pe
 ## Änderung dieser Datenschutz-Erklärung
 
 Diese Datenschutzerklärung wird angepasst, wenn sich etwas an der Art und Weise ändert, wie wir mit Personendaten umgehen. Die Änderungen werden auf der Webseite publiziert. Für weitere Auskünfte wenden Sie sich an [privacy@heimv.ch](mailto:privacy@heimv.ch)
-
