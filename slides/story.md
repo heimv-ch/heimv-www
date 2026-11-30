@@ -1,4 +1,5 @@
 ---
+
 marp: true
 theme: gaia
 _class: lead
@@ -7,6 +8,7 @@ _class: lead
 <style>
 
   :root {
+    font-size: 26px;
     --color-background: rgb(240 240 250);
     --color-foreground: #333;
     --color-highlight: rgb(89 89 158);
@@ -56,23 +58,23 @@ aktuelle Pfadiämtli:
 - Mitglied der IT-Kommission der PBS
 - Vorstand Verein Pfadiheime St. Georg
 
---- 
+---
 
 # Der Verein Pfadiheime St. Georg
 
 ![w:240px](https://pfadi-heime.ch/wp-content/uploads/2019/11/cropped-logo-verein.svg_-3.png)
 
-(3) Pfadiheime 
+(3) Pfadiheime
 
 - Villa Kunterbunt (Glarus Süd GL)
 - Mühlebächli (Glarus Süd GL)
 - Birchli (Einsiedeln SZ)
 
---- 
+---
 
 # Der Verein Pfadiheime St. Georg
 
-- 200 bis 300 Buchungen / Jahr 
+- 200 bis 300 Buchungen / Jahr
 - Teilzeitstelle für die Verwaltung
 - Angestellte Heimwärte vor Ort
 
@@ -96,11 +98,11 @@ Bisher:
 
 - Alles ein in die Jahre gekommen
 - Wenig Flexibilität für Veränderungen
-- Keine Chance für ein 4. Heim 
+- Keine Chance für ein 4. Heim
 
 **Kennt das Jemand?**
 
---- 
+---
 
 # Die Suche nach bestehenden Lösungen 
 
@@ -108,19 +110,18 @@ bestehenden Software auf dem Markt:
 
 - Angebot meist beschränkt auf Hotel und FeWo
 - Kosten teilweise ins unbezahlbare
-- Keine befriedingende Lösungen 
+- Keine befriedingende Lösungen
 
-
---- 
+---
 
 # Die Vorstandsgruppe 
 
 Aus dem Vorstand bildete sich eine Gruppe, die sich dem Problem annehmen wollte
 
-- *Smily*: Konzept und Hauptkunde
-- *Müme*: Konzept und Visionär
-- *Oktopus*: Tester und Hinterfrager
-- *Filou*: Entwicklung
+- _Smily_: Konzept und Hauptkunde
+- _Müme_: Konzept und Visionär
+- _Oktopus_: Tester und Hinterfrager
+- _Filou_: Entwicklung
 
 ---
 
@@ -132,17 +133,17 @@ Aus dem Vorstand bildete sich eine Gruppe, die sich dem Problem annehmen wollte
 
 # Die Misson 
 
-Ein Software schaffen, die den Anforderungen gerecht werden kann 
+Ein Software schaffen, die den Anforderungen gerecht werden kann
 
 - Start mit Konzept 70 seitigem 2017
 - Vorstand bewilligt Budget von 20'000
 
---- 
+---
 
 # Die Umsetzung
 
 - Start mit Umsetzung 2017
-- Regelmässige Samstage zum testen, verbessern und weiterplanen 
+- Regelmässige Samstage zum testen, verbessern und weiterplanen
 - Kein guter Name, immer nur die «Heimverwaltung»
 
 ---
@@ -157,16 +158,15 @@ Fazit:
 
 - Die Software war den Anforderungen gewachsen, das Projekt ein Erfolg
 
-
 ---
 
 # Die Stiftung
 
 - Bei der Stiftung Pfadiheime Schweiz stiess das Projekt auf grosses Interesse
 - 2021 ging die Software in die Schirmherrschaft der Stiftung über, um sie möglichst vielen Pfadiheimen einfach zugänglich zu machen
-- Projekt zur Finanzierung bei der Pfadistiftung bewilligt 
+- Projekt zur Finanzierung bei der Pfadistiftung bewilligt
 
---- 
+---
 
 # Die Gegenwart 
 
@@ -179,7 +179,7 @@ Heute hat HeimV:
   - Pfadi Chutze
 - Über 6'000 abgewickelte Buchungen
 
---- 
+---
 
 # Die Features 
 
@@ -190,6 +190,52 @@ Heute hat HeimV:
 - Preisstuktur flexibel abbilden und abrechnen
 - Buchungsdaten als Auszüge einfach exportieren
 - ...
+
+---
+
+# Feature: Reservationsanfragen
+
+- Anfragen laufen über den Belegungsplan und ein einfaches Formular
+- Zwei-Schritt-Prozess mit E-Mail-Bestätigung für mehr Sicherheit
+- Wiederkehrende Mieter können schneller wieder buchen, ohne alles neu einzugeben
+
+---
+
+# Feature: Verträge
+
+- Verträgsvorlage wird für jede Buchung angewendet und kann angepasst werden
+- Unterschriften und zusätziche Dokumente sind Teil des Workflows
+
+---
+
+# Feature: Rechnungen
+
+- Rechnungen mit Fristen, Zahlungsterminen und QR-Rechnung verwalten
+- Zahlungseingänge lassen sich mit CAMT.054-Importen importieren
+- IBAN, Adressdaten und Textvorlagen sind individuell konfigurierbar
+
+---
+
+# Feature: Heimübergabe & Rücknahme
+
+- Verantwortlichkeiten können an Funktionäre delegiert werden
+- Funktionäre erhalten automatische E-Mail-Hinweise im Workflow
+
+---
+
+# Feature: Tarife & Abrechnung
+
+- Preise werden in der Tarifstrukt erfasst und automatisch ausgewählt
+- Pauschalen, Verbrauch, Übernachtungen und Zählerstände werden unterstützt
+- Bedingungen wählen den passenden Tarif je nach Buchung automatisch aus
+
+---
+
+# Feature: Auszüge & Export
+
+- Buchungsdaten lassen sich als Auszüge einfach exportieren
+- Daten können für Auswertungen, Berichte oder Übernahmen verwendet werden
+- CSV- und andere Datenformate lassen sich unkompliziert weiterverarbeiten
 
 ---
 
