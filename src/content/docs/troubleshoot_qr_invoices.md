@@ -1,6 +1,7 @@
 ---
 
 title: Probleme mit QR Rechnungen beheben
+featured: false
 --- 
 
 HeimV kann automatisch eine QR-Zahlungsteil für Rechnungen erstellen, sofern alle Vorausetzungen erfüllt sind:

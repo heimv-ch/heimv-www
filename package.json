@@ -1,6 +1,7 @@
 {
   "name": "heimv-www",
   "type": "module",
+  "packageManager": "pnpm@12.25.1",
   "version": "1.0.1",
   "scripts": {
     "dev": "astro dev",

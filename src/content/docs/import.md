@@ -7,7 +7,7 @@ featured: true
 
 ![](/docs/booking-import.png)
 
-Daten von bestehenden Buchungen können in HeimV übernommen werden. Dazu kann man die 
+Daten von bestehenden Buchungen können in HeimV übernommen werden. Dazu kann man die
 [CSV-Vorlage herunterladen](/booking_import_template.csv) und mit den Daten befüllen. Siehe Details unter [Verfügbare Spalten](#verfügbare-spalten).
 
 Der Import kann dann über [Buchungen]() » [Neu]() » [Import]() gestartet werden.
