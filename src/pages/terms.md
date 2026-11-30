@@ -1,4 +1,5 @@
 ---
+
 layout: ../layouts/MainDocument.astro
 title: AGB
 ---
@@ -73,11 +74,11 @@ _8610 Uster_
   können.
 
 - Der Anbieter leistet Support im Rahmen von «Best-Effort», sofern nicht schriftlich anderes vereinbart wurde.
-  Wartungsarbeiten und nicht vorhersehbare Unterbre­chungen sind möglich und 
-  der Anbieter schuldet keine garantierte Verfügbarkeit. 
+  Wartungsarbeiten und nicht vorhersehbare Unterbre­chungen sind möglich und
+  der Anbieter schuldet keine garantierte Verfügbarkeit.
 
 - Der Kunde erhält ausschliesslich das Recht, HeimV gemäss Vertrag und
-  diesen AGB als «Software-as-a-Service»-Dienst (SaaS) zu nutzen. 
+  diesen AGB als «Software-as-a-Service»-Dienst (SaaS) zu nutzen.
   Eigentumsrechte, Urheberrechte und sonstige Schutzrechte an der Software, bleiben uneingeschränkt beim Anbieter.
 
 ## Beendigung des Vertrags
@@ -92,9 +93,9 @@ _8610 Uster_
   jederzeit zu kündigen. Dazu zählen strafbare Handlungen, Ausnutzung
   von Lücken im Programmcode oder übermässige Beanspruchung von HeimV.
 
-- Nach Vertragsende stellt der Anbieter exportierbare Daten auf schriftliches 
-Verlangen für 30 Tage in einem gängigen, maschinenlesbaren Format zur Verfügung. 
-Danach kann der Anbieter die Daten löschen.
+- Nach Vertragsende stellt der Anbieter exportierbare Daten auf schriftliches
+  Verlangen für 30 Tage in einem gängigen, maschinenlesbaren Format zur Verfügung.
+  Danach kann der Anbieter die Daten löschen.
 
 ## Haftung
 
