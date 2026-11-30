@@ -1,23 +1,22 @@
 ---
-
 layout: ../layouts/MainDocument.astro
 title: AGB
 ---
 
-# AGB
+# Allgemeine Geschäftsbedingungen
 
-_Stand: 25.08.2023_
+_Stand: 30.11.2026_
 
 _HeimV soll die Verwaltung von Pfadiheimen und Gruppenunterkünften
-einfacher machen. Dafür suchen wir eine Beziehung zu unseren Kunden, die
-aufrecht, fair und dem guten Zweck gewidmet ist._
+einfacher machen. Dafür streben wir eine Beziehung zu unseren Kunden an, 
+die aufrecht, fair und dem guten Zweck gewidmet ist._
 
 ## Geltungsbereich
 
 Die nachstehenden Allgemeinen Geschäftsbedingungen (nachfolgend «AGB»
-genannt) regeln das Rechtsverhältnis zwischen der HeimV Software,
-Inhaber Diego Steiner (nachfolgend «Anbieter» oder «Anbieter» genannt)
-und Nutzern (nachfolgend «Kunde» genannt) des Dienstes HeimV -
+genannt) regeln das Rechtsverhältnis zwischen _HeimV Software,
+Inhaber Diego Steiner_ (nachfolgend «Anbieter» genannt)
+und _Nutzern_ (nachfolgend «Kunde» genannt) des Dienstes HeimV -
 Heimverwaltungssoftware (nachfolgend «HeimV» genannt).
 
 HeimV wird betrieben von:
@@ -29,9 +28,14 @@ _8610 Uster_
 - Mit dem Kunden abgeschlossene Einzelvereinbarungen gehen den
   vorliegenden AGB vor.
 
-- Der Anbieter behält sich das Recht vor, diese AGB jederzeit zu ändern.
-  Alle Änderungen werden mit der Veröffentlichung der neuen AGB auf der
-  Website wirksam.
+- Der Anbieter kann diese AGB ändern. Wesentliche Änderungen werden dem
+  Kunden mindestens 30 Tage vor ihrem Inkrafttreten schriftlich oder in
+  elektronischer Form mitgeteilt und auf der Website veröffentlicht.
+  Widerspricht der Kunde einer wesentlichen Änderung nicht innert 30 Tagen
+  nach Zugang der Mitteilung, gilt die Änderung als angenommen. Der Kunde
+  kann den Vertrag bei einer wesentlichen Änderung auch fristlos kündigen.
+  Änderungen, die gesetzlich vorgeschrieben oder für den Kunden vorteilhaft
+  sind, können ohne Zustimmung wirksam werden.
 
 - Der Kunde akzeptiert mit seiner Zustimmung der AGB oder Nutzung von
   HeimV diese AGB als Bestandteil jedes Vertrages zwischen dem Anbieter
@@ -39,6 +43,8 @@ _8610 Uster_
 
 - Der massgebliche Zeitpunkt für die Anwendbarkeit der gültigen AGB ist
   der erste «Login-Vorgang» des Kunden auf HeimV.
+
+<!-- typst:pagebreak -->
 
 ## Leistungen
 
@@ -66,8 +72,13 @@ _8610 Uster_
   Beschädigung oder Verlust von Daten oder Zugriff von Unbefugten führen
   können.
 
-- Der Anbieter leistet Support im Rahmen von «Best-Effort», sofern
-  nichts anderes vereinbart wurde.
+- Der Anbieter leistet Support im Rahmen von «Best-Effort», sofern nicht schriftlich anderes vereinbart wurde.
+  Wartungsarbeiten und nicht vorhersehbare Unterbre­chungen sind möglich und 
+  der Anbieter schuldet keine garantierte Verfügbarkeit. 
+
+- Der Kunde erhält ausschliesslich das Recht, HeimV gemäss Vertrag und
+  diesen AGB als «Software-as-a-Service»-Dienst (SaaS) zu nutzen. 
+  Eigentumsrechte, Urheberrechte und sonstige Schutzrechte an der Software, bleiben uneingeschränkt beim Anbieter.
 
 ## Beendigung des Vertrags
 
@@ -81,6 +92,10 @@ _8610 Uster_
   jederzeit zu kündigen. Dazu zählen strafbare Handlungen, Ausnutzung
   von Lücken im Programmcode oder übermässige Beanspruchung von HeimV.
 
+- Nach Vertragsende stellt der Anbieter exportierbare Daten auf schriftliches 
+Verlangen für 30 Tage in einem gängigen, maschinenlesbaren Format zur Verfügung. 
+Danach kann der Anbieter die Daten löschen.
+
 ## Haftung
 
 - Der Kunde verwendet HeimV auf eigenes Risiko.
@@ -88,18 +103,35 @@ _8610 Uster_
 - Der Kunde haftet selbst für Schäden, die durch die nicht
   vertragsgemässe Benutzung von HeimV entstehen.
 
-- Der Anbieter lehnt jede Haftung und Gewährleistung ab, soweit
-  gesetzlich zulässig. Dies schliesst Schäden aus Verlust, Löschung oder
-  Offenlegung von Daten sowie aus Fahrlässigkeit ein.
+- Der Anbieter haftet nur für Schäden, die vorsätzlich oder grob
+  fahrlässig verursacht wurden. Bei leichter Fahrlässigkeit haftet der
+  Anbieter höchstens im Umfang der vom Kunden für die letzten 12 Monate
+  bezahlten Nutzungsgebühr. Diese Haftungsbeschränkung gilt nicht, soweit
+  eine Haftung zwingend gesetzlich vorgeschrieben ist. Der Anbieter haftet
+  nicht für mittelbare Schäden, entgangenen Gewinn, entgangene Einsparungen,
+  Datenverlust oder Folgeschäden, soweit diese Haftungsbeschränkung
+  gesetzlich zulässig ist.
 
 - Im Falle höherer Gewalt, welche die Leistungserfüllung wesentlich
   beeinträchtigen oder verunmöglichen, hat der Anbieter den Kunden von
   der Art des betreffenden Ereignisses und seiner voraussichtlichen
   Dauer so rasch wie möglich zu benachrichtigen.
 
+<!-- typst:pagebreak -->
+
 ## Datenverarbeitung
 
-- Der Kunde ist für die Sicherung seiner Daten selbst verantwortlich.
+- Der Anbieter übernimmt keine Garantie für die Verfügbarkeit von Backups
+  oder die Wiederherstellbarkeit von Daten. Der Kunde ist verpflichtet,
+  für eigene Sicherungskopien und einen angemessenen Schutz seiner Daten zu
+  sorgen.
+
+- Der Kunde kann seine in HeimV gespeicherten Daten während der Vertragsdauer
+  exportieren, soweit die Software diese Funktion bereitstellt. Nach
+  Vertragsende stellt der Anbieter die exportierbaren Daten dem Kunden auf
+  schriftliches Verlangen für 30 Tage in einem gängigen, maschinenlesbaren
+  Format zur Verfügung. Nach Ablauf dieser Frist kann der Anbieter die Daten
+  löschen.
 
 - Der Kunde ist verpflichtet, Zugangsdaten geheim zu halten und vor
   unberechtigtem Zugriff zu schützen.
@@ -113,7 +145,8 @@ _8610 Uster_
 
 - Der Anbieter hält sich an die in der Datenschutzerklärung
   festgehaltenen Bestimmungen und damit auch an die geltenden
-  Datenschutzgesetze.
+  Datenschutzgesetze. Er trifft angemessene technische und organisatorische
+  Massnahmen zum Schutz der Daten.
 
 - Der Anbieter ist verpflichtet, Dritten gegenüber strengstes
   Stillschweigen über alle ihr vom Kunden anvertrauten Informationen,
@@ -135,8 +168,12 @@ _8610 Uster_
   Ablauf dieser Zahlungsfrist befindet sich der Kunde ohne Mahnung in
   Verzug.
 
-- Befindet sich der Kunde in Verzug, kann der Anbieter den Zugang des
-  Kunden sperren.
+- Befindet sich der Kunde in Verzug oder steht im Verdacht, HeimV
+  missbräuchlich zu Nutzen, kann der Anbieter den Zugang des
+  Kunden sperren. Der Anbieter kann den Zugang auch vorübergehend sperren,
+  wenn dies zur Sicherheit oder zur Einhaltung gesetzlicher Vorschriften
+  erforderlich ist.
+  Die Sperrung soll, soweit möglich, angekündigt und verhältnismässig erfolgen.
 
 - Nach erfolgloser Mahnung kann der Anbieter den Vertrag fristlos
   kündigen. Die Daten des Kunden können dann ebenfalls gelöscht werden.
@@ -145,7 +182,7 @@ _8610 Uster_
 
 - Auf diese AGB, die darauf beruhenden Vertragsbeziehungen und
   allfällige Streitigkeiten findet ausschliesslich materielles
-  schweizerisches Recht Anwendung.
+  schweizerisches Recht unter Ausschluss des Kollisionsrechts Anwendung.
 
 - Ausschliesslicher Gerichtsstand ist Uster.
 

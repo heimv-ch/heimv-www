@@ -3,6 +3,22 @@
 @plugin "@tailwindcss/typography";
 
 @font-face {
+  font-family: "Roboto";
+  src: url("/fonts/Roboto.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/fonts/Roboto-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Patua One";
   src: url("/fonts/PatuaOne-Regular.ttf") format("truetype");
   font-style: normal;
@@ -23,6 +39,7 @@
   --color-heimv-900: #2e2e52;
   --color-heimv-950: #29297a;
   --font-heading: "Patua One", "sans-serif";
+  --font-sans: "Roboto", "sans-serif";
 }
 
 .bg-circle {
