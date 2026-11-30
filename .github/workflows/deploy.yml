@@ -17,6 +17,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Setup Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Render terms PDF
+        run: typst compile --font-path public/fonts typst/terms.typ public/terms.pdf
+
       - name: Build
         uses: withastro/action@v6
         with:
