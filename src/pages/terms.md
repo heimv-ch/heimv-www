@@ -1,5 +1,4 @@
 ---
-
 layout: ../layouts/MainDocument.astro
 title: AGB
 ---

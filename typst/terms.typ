@@ -6,7 +6,7 @@
 #let source = read("../src/pages/terms.md")
 #let parts = source.split(marker)
 
-#let (metadata, first) = render-with-metadata(
+#let (metadata, body) = render-with-metadata(
   parts.at(0),
   metadata-block: "frontmatter-yaml",
 )
@@ -17,7 +17,7 @@
   #v(2em)
 ]
 
-#first
+#body
 
 #for part in parts.slice(1) [
   #pagebreak()
